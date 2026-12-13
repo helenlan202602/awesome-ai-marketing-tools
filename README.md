@@ -17,6 +17,7 @@ A curated list of AI-powered marketing automation tools for social media, email,
 | Tool | Description | Pricing |
 |------|-------------|---------|
 | **[AutoClaw](https://autoclaw.jytech.us/)** | AI marketing automation with autonomous agents for email, SEO, social, and lead gen | Free - $149/mo |
+| **[FairValid MCP](https://fairvalid.com/help/mcp)** | Hosted tools for AI assistants to verify supplied email lists before marketing workflows; account required | 300 shared free credits/month; paid additional usage |
 | Brevo (Sendinblue) | Email marketing & CRM | Free - $65/mo |
 | Mailchimp | Email marketing & automation | Free - $350/mo |
 | ConvertKit | Creator-focused email marketing | Free - $59/mo |
