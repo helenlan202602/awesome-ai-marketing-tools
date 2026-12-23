@@ -11,6 +11,7 @@ A curated list of AI-powered marketing automation tools for social media, email,
 | Hootsuite | Social media management platform | $99/mo+ |
 | Sprout Social | Social media management & analytics | $249/mo+ |
 | Later | Visual social media planning | Free - $80/mo |
+| **[Overdrive Lab Agent](https://overdrivelab.com/agents)** | Draft channel-specific posts, review them, and schedule approved posts from compatible AI apps through a hosted MCP connector. | $24.99 USD per brand/month after a 7-day trial (card required) |
 
 ## Email Marketing
 
