@@ -11,6 +11,7 @@ A curated list of AI-powered marketing automation tools for social media, email,
 | Hootsuite | Social media management platform | $99/mo+ |
 | Sprout Social | Social media management & analytics | $249/mo+ |
 | Later | Visual social media planning | Free - $80/mo |
+| [Sofia](https://www.sofia-post.com/en) | Draft and schedule social posts with an AI assistant and compare performance across networks | Free, paid plans from €9/month per location |
 
 ## Email Marketing
 
