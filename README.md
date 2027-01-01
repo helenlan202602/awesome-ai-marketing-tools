@@ -11,6 +11,7 @@ A curated list of AI-powered marketing automation tools for social media, email,
 | Hootsuite | Social media management platform | $99/mo+ |
 | Sprout Social | Social media management & analytics | $249/mo+ |
 | Later | Visual social media planning | Free - $80/mo |
+| [TokPortal MCP](https://developers.tokportal.com/mcp) | Schedule posts and track results on TikTok and Instagram accounts operated by human managers. | Paid managed service |
 
 ## Email Marketing
 
